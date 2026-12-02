@@ -19,7 +19,7 @@ The stack is chosen so one TypeScript codebase serves both multi-tenant SaaS and
 | Search | Postgres full-text search in v1, OpenSearch when needed (`ARC-012`) | Avoid early infrastructure |
 | Realtime | Server-sent events for execution presence and notifications | Simpler than websockets behind proxies |
 | AI | Provider adapter, Anthropic Claude as default model provider, configurable per tenant, off by default | See file 07 |
-| Infra | Docker images, Terraform, AWS (ECS Fargate or EKS), RDS Postgres, ElastiCache, S3, KMS, CloudFront/WAF | Mature regulated-cloud story; regions US, EU, India |
+| Infra | Docker images, Terraform, AWS (ECS Fargate or EKS), RDS Postgres, ElastiCache, S3, KMS, CloudFront/WAF | AWS confirmed as the cloud (2026-12-02); regions US, EU, India assumed |
 | Observability | OpenTelemetry traces and metrics, structured JSON logs, Sentry for errors | No customer data in telemetry |
 | CI/CD | GitHub Actions: lint, typecheck, unit, integration, e2e, trace report, SBOM, container scan | Evidence for the vendor validation pack |
 | Testing | Vitest (unit, integration against real Postgres via Testcontainers), Playwright (e2e, accessibility with axe) | Tests double as OQ evidence |

@@ -73,10 +73,15 @@ Suggested Phase 1 order: ARC-003/004/005 → OPS-001/002 (tenancy, RLS) → CMP-
 - Ticks each acceptance criterion in the description with the test or screenshot that proves it.
 - Keeps `trace:report` green: no Must requirement in a finished phase without a tagged test.
 
-## Open decisions for Akhil
+## Decisions
 
-1. Final product name (working name ValXpert) and trademark check (`WEB-010`).
-2. CRM for the website: keep Zoho (as the README assumes) or move to HubSpot (`WEB-005`).
-3. Launch regions: US, EU and India assumed (`OPS-003`).
-4. Pricing model and editions (`WEB-006`).
-5. Cloud provider: AWS assumed; Azure matters for some pharma IT policies and could be the second target for customer-cloud deployments.
+Confirmed by Akhil on 2026-12-02:
+
+| Topic | Decision | Requirements affected |
+|---|---|---|
+| Product name | **ValXpert** (company and brand stay ValXperts); trademark check still to do | `WEB-010` |
+| CRM | **Zoho CRM** for website leads, demo requests and quotes | `WEB-005`, `WEB-006` |
+| Pricing | **Dynamic**: an estimator driven by a versioned price book, quotes sent to Zoho | `WEB-006` |
+| Cloud | **AWS** for SaaS, dedicated and the first customer-cloud target | `ARC` stack, `OPS-003` |
+
+Still assumed, not yet confirmed: launch regions US, EU and India (`OPS-003`). Azure as a second customer-cloud target stays a later option.

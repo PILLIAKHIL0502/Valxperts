@@ -49,7 +49,7 @@ ValXpert links out to an eQMS for CAPA and training records through integrations
 ## Naming
 
 - **ValXperts** is the company and brand, at `valxperts.com`.
-- **ValXpert** is the working product name used in these documents. Confirm the final product name before the website's platform pages go live (`WEB-010`).
+- **ValXpert** is the product name (confirmed 2026-12-02). A trademark check is still required before launch (`WEB-010`).
 - Platform URLs: `app.valxperts.com` (SaaS), `docs.valxperts.com`, `trust.valxperts.com`, `status.valxperts.com`.
 
 ## Glossary

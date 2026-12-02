@@ -75,7 +75,7 @@ Acceptance criteria
 Priority: Must · Phase: 0
 
 Acceptance criteria
-- [ ] `/demo` form (name, work email, company, role, validation types of interest, region, message) posts to the CRM (Zoho per the README, or HubSpot if chosen) through a server action with spam protection (honeypot + Turnstile) and rate limiting.
+- [ ] `/demo` form (name, work email, company, role, validation types of interest, region, message) posts to Zoho CRM (decision, 2026-12-02) via the Zoho CRM API or webform through a server action with spam protection (honeypot + Turnstile) and rate limiting.
 - [ ] Consent checkbox and privacy link; no marketing email without opt-in (GDPR).
 - [ ] Thank-you page offers a calendar booking link.
 
@@ -83,7 +83,13 @@ Acceptance criteria
 Priority: Should · Phase: 3
 
 Acceptance criteria
-- [ ] Plans presented by edition (e.g. Starter, Professional, Enterprise) with feature table and deployment options; "Contact us" for Enterprise. Final prices are a business decision and are placeholders until confirmed.
+Decision (Akhil, 2026-12-02): pricing is dynamic. The page shows a price calculated from the buyer's choices rather than fixed list prices.
+
+- [ ] An interactive estimator: edition (e.g. Starter, Professional, Enterprise), number of named users by role type (authors/approvers vs executors vs read-only), number of sites, add-on modules (validation types, AI assist, offline execution, integrations), deployment option (SaaS, dedicated, customer cloud) and billing term (annual, multi-year).
+- [ ] Currency follows the visitor's region (USD, EUR, INR) with a manual switch.
+- [ ] Prices, tiers, discounts and module rules live in a versioned price book (JSON in the repo or the CMS from `WEB-013`) that marketing can change without a code deploy; the page shows the price book's effective date.
+- [ ] "Get a quote" sends the configured estimate to Zoho CRM as a lead/deal with all selections (`WEB-005`); Enterprise and customer-cloud selections show "Contact sales" instead of a number.
+- [ ] The estimate is clearly labelled as an estimate; the binding price is the signed quote.
 
 ### WEB-007 Compare pages
 Priority: Should · Phase: 4
@@ -108,11 +114,14 @@ Acceptance criteria
 - [ ] Cookie consent with analytics off until consent (privacy-friendly analytics such as Plausible preferred).
 - [ ] Security headers (CSP, HSTS, frame-ancestors, referrer policy).
 
-### WEB-010 Product naming confirmed
+### WEB-010 Product naming
 Priority: Must · Phase: 3
 
+Decision (Akhil, 2026-12-02): the platform is named **ValXpert**; the company and brand stay **ValXperts**.
+
 Acceptance criteria
-- [ ] The platform's public name (working name "ValXpert") is confirmed, trademark-checked, and used consistently across site, app and docs before `/platform` pages go live.
+- [ ] "ValXpert" is used consistently for the product across site, app and docs, and "ValXperts" for the company, services and domain.
+- [ ] A trademark clearance check for "ValXpert" in the launch regions is completed before `/platform` pages go live.
 
 ### WEB-011 Free trial sign-up
 Priority: Could · Phase: 4
@@ -130,4 +139,4 @@ Acceptance criteria
 Priority: Could · Phase: 4
 
 Acceptance criteria
-- [ ] Marketing can edit page copy and publish blog posts without a developer, via a git-based CMS or headless CMS; preview before publish.
+- [ ] Marketing can edit page copy and publish blog posts without a developer, via a git-based CMS or headless CMS; preview before publish. The same CMS holds the pricing price book (`WEB-006`).
